@@ -3,7 +3,7 @@ const TEXTOS = {
 n1:['Vídeo','Vídeo','Vidéo','Video','Video','Video'],
 n2:['Equipamento','Equipo','Matériel','Gear','Ausrüstung','Attrezzatura'],
 n3:['Perguntas','Preguntas','Questions','Questions','Fragen','Domande'],
-h1:['Seu voo em 3D, pronto para os Stories','Tu vuelo en 3D, listo para Historias','Votre vol en 3D, prêt pour vos stories','Your flight in 3D, ready for Stories','Dein Flug in 3D, bereit für die Story','Il tuo volo in 3D, pronto per le Storie'],
+h1:['Seu voo em 3D, pronto para Stories e feed','Tu vuelo en 3D, listo para Historias y feed','Votre vol en 3D, prêt pour vos stories et votre fil','Your flight in 3D, ready for Stories and feed','Dein Flug in 3D, bereit für Story und Feed','Il tuo volo in 3D, pronto per Storie e feed'],
 sub:['Abra o IGC do seu voo de parapente e reviva a decolagem, as térmicas e o pouso sobre o relevo do lugar.','Abre el IGC de tu vuelo en parapente y revive el despegue, las térmicas y el aterrizaje sobre el relieve del lugar.','Ouvrez l’IGC de votre vol en parapente et revivez le décollage, les thermiques et l’atterrissage sur le relief du site.','Open the IGC of your paragliding flight and relive the take-off, the thermals and the landing over the real terrain.','Öffne die IGC-Datei deines Gleitschirmflugs und erlebe Start, Thermik und Landung über dem echten Gelände noch einmal.','Apri l’IGC del tuo volo in parapendio e rivivi decollo, termiche e atterraggio sul rilievo del posto.'],
 see:['Ver o vídeo','Ver el vídeo','Voir la vidéo','Watch the video','Video ansehen','Guarda il video'],
 soon:['Em breve na Google Play','Próximamente en Google Play','Bientôt sur Google Play','Coming soon to Google Play','Bald bei Google Play','Presto su Google Play'],
