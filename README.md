@@ -9,7 +9,7 @@ Página de apresentação do app, em https://afnovais.github.io/apuflyreel-app/.
 - `textos.js`: todos os textos da página e as perguntas (`PERGUNTAS`), sempre na ordem **pt, es, fr, en, de, it**. É o arquivo para editar no dia a dia.
 - `index.html`: estrutura, visual e o script de língua, vídeo e som. Cada `data-t="chave"` puxa um texto de `textos.js`.
 - `privacidade.html` e `privacidade.js`: política de privacidade nas seis línguas, com a data em `DATA`. As lojas apontam para `privacidade.html`.
-- `img/`: imagens, bandeiras e, por língua, `voo-<língua>.mp4`, `vela-<língua>.webp` e `selete-<língua>.webp`. `link.jpg` (1200×630) é a figura que aparece ao mandar o link.
+- `img/`: imagens, bandeiras e, por língua, `voo-<língua>.mp4`, `amigos-<língua>.mp4` (voo em grupo), `vela-<língua>.webp` e `selete-<língua>.webp`. `link.jpg` (1200×630) é a figura que aparece ao mandar o link.
 
 `?lang=de` abre direto numa língua. Sem isso, vale a última escolhida ou a do aparelho; língua desconhecida abre em inglês.
 
@@ -23,7 +23,7 @@ Página de apresentação do app, em https://afnovais.github.io/apuflyreel-app/.
 
 ## Regras
 
-- Só aparece equipamento de fabricante que autorizou. Hoje: **Sol Paragliders**. Marca nova entra depois da autorização, e a chave `gs` diz quais são.
+- Só aparece equipamento de fabricante que autorizou. Hoje: **Sol Paragliders**. Marca nova entra depois da autorização, e as chaves `gs` e `fs` dizem quais são.
 - O crédito dos mapas no rodapé é exigência de licença.
 - Os voos mostrados são inventados e identificados como demonstração.
 - O vídeo é um trecho em **10×** (uma térmica e uma descendente), não o voo inteiro: com o voo todo em 30 s o vário soa mal.

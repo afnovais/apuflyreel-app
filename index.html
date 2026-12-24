@@ -49,6 +49,10 @@ ol svg{width:44px;height:44px;fill:none;stroke:var(--sky);stroke-width:2.6;strok
 .snd{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;height:48px;padding:0 20px;border-radius:24px;background:#fff;color:var(--ink);font-weight:600;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 .nums{display:flex;justify-content:center;gap:30px;margin-top:22px;text-align:center}.nums b{display:block;font:700 28px/1.1 'Barlow Semi Condensed',Bahnschrift,sans-serif}.nums span{font-size:14px;color:#c3d6cc}
 
+/* com amigos */
+.crew{background:var(--sky);padding:clamp(64px,8vw,120px) 0}.crew .in{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1.15fr);gap:clamp(40px,8vw,120px);align-items:center}
+.crew .lead{color:#1f3b3a}.crew dl{margin:36px 0 0;display:grid;gap:22px}.crew dl div{border-left:5px solid var(--c);padding-left:18px}.crew dt{font:700 24px/1.15 'Barlow Semi Condensed',Bahnschrift,sans-serif}.crew dd{margin:4px 0 0;color:#1f3b3a;max-width:34em}.crew small{display:block;margin-top:28px;font-size:15px;color:#1f3b3a}
+
 /* decolagem ao pouso */
 .acts{background:var(--rock);padding:clamp(64px,8vw,120px) 0}
 .acts .head{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;align-items:end}.acts .head p{font-size:19px;color:#3d4b44}
@@ -85,8 +89,9 @@ footer .c{grid-column:1/-1;border-top:1px solid #2f5644;padding-top:22px;font-si
  .top:after{background:linear-gradient(180deg,rgba(9,30,58,.5),transparent 34%),linear-gradient(0deg,rgba(6,22,15,.94) 12%,rgba(6,22,15,.62) 34%,transparent 56%)}
  nav .l{display:none}footer nav .l{display:block}
  .say{margin-block:0;padding:0 0 74px;flex:1;display:flex;flex-direction:column}.say h1{max-width:none}.say p{max-width:none}h1{font-size:clamp(40px,11.4vw,60px);margin-top:4px}.say p{margin-top:auto;font-size:18px}.go{margin-top:20px}.btn{width:100%;justify-content:center}.soon{width:100%;text-align:center}
- .film .in,.gear .in,.ask .in,.acts .head{grid-template-columns:minmax(0,1fr)}
+ .film .in,.crew .in,.gear .in,.ask .in,.acts .head{grid-template-columns:minmax(0,1fr)}
  .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:0;margin-inline:calc(max(10vw,40px)/-2);padding-inline:calc(max(10vw,40px)/2);gap:12px;scrollbar-width:none}.strip figure{flex:0 0 68%;scroll-snap-align:center;border-radius:22px;overflow:hidden}
+ .crew .txt{order:-1}
  .land{background:#4d76ad;min-height:860px}.land:after{background:linear-gradient(180deg,rgba(9,30,58,.5),transparent 50%)}.land img{top:auto;bottom:0;height:68%;object-position:58% 50%;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
  .gear .txt{padding-bottom:0}.duo{gap:12px;margin-bottom:-50px}.duo .phone{border-radius:30px;padding:6px}.duo .phone img{border-radius:25px}.duo .phone+.phone{margin-top:40px}
  footer .in{grid-template-columns:1fr}
@@ -94,7 +99,7 @@ footer .c{grid-column:1/-1;border-top:1px solid #2f5644;padding-top:22px;font-si
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header class="top"><picture><source media="(max-width:860px)" srcset="img/topo-cel.webp"><img src="img/topo.webp" alt="" fetchpriority="high"></picture>
- <nav class="in"><a class="logo" href="#"><img src="img/icone.svg" alt="">ApuFlyReel</a><a class="l" href="#video" data-t="n1"></a><a class="l" href="#equipamento" data-t="n2"></a><a class="l" href="#perguntas" data-t="n3"></a>
+ <nav class="in"><a class="logo" href="#"><img src="img/icone.svg" alt="">ApuFlyReel</a><a class="l" href="#video" data-t="n1"></a><a class="l" href="#amigos" data-t="n4"></a><a class="l" href="#equipamento" data-t="n2"></a><a class="l" href="#perguntas" data-t="n3"></a>
   <div class="lang"><button id="lang" aria-haspopup="true" aria-expanded="false"><img alt=""><span></span></button><ul hidden></ul></div></nav>
  <div class="in say"><h1 data-t="h1"></h1><p data-t="sub"></p><div class="go"><a class="btn" href="#video" data-t="see"></a><span class="soon" data-t="soon"></span></div></div>
  <p class="in cap"><span data-t="cap"></span></p></header>
@@ -105,6 +110,8 @@ footer .c{grid-column:1/-1;border-top:1px solid #2f5644;padding-top:22px;font-si
  <li><svg viewBox="0 0 44 44"><rect x="12" y="4" width="20" height="36" rx="4"/><path d="m19 16 8 6-8 6z"/></svg><div><h3 data-t="s3"></h3><p data-t="s3p"></p></div></li></ol></div>
  <div><div class="phone"><video id="v" poster="img/voo.webp" muted loop playsinline preload="metadata"></video><button class="snd" id="snd" data-t="on"></button></div>
  <div class="nums"><div><b data-n="53.2">53,2 km</b><span data-t="k1"></span></div><div><b>1h22</b><span data-t="k2"></span></div><div><b data-n="3993">3.993 m</b><span data-t="k3"></span></div></div></div></div></section>
+<section class="crew" id="amigos"><div class="in"><div class="phone"><video id="g" poster="img/amigos.webp" muted loop playsinline preload="none"></video></div>
+ <div class="txt"><h2 data-t="fh"></h2><p class="lead" data-t="fp"></p><dl><div style="--c:#d93d1f"><dt data-t="f1"></dt><dd data-t="f1p"></dd></div><div style="--c:#1f4194"><dt data-t="f2"></dt><dd data-t="f2p"></dd></div><div style="--c:#fbe111"><dt data-t="f3"></dt><dd data-t="f3p"></dd></div></dl><small data-t="fs"></small></div></div></section>
 <section class="acts"><div class="in"><div class="head"><h2 data-t="ah"></h2><p data-t="ap"></p></div><div class="strip">
  <figure><img src="img/infla.webp" alt="" loading="lazy"><figcaption data-t="a1"></figcaption></figure><figure><img src="img/corre.webp" alt="" loading="lazy"><figcaption data-t="a2"></figcaption></figure><figure><img src="img/voo.webp" alt="" loading="lazy"><figcaption data-t="a3"></figcaption></figure><figure><img src="img/pouso.webp" alt="" loading="lazy"><figcaption data-t="a4"></figcaption></figure></div></div></section>
 <section class="land"><img src="img/torres.webp" alt="" loading="lazy"><div class="in"><div class="box"><h2 data-t="lh"></h2><p data-t="lp"></p></div></div></section>
@@ -115,7 +122,7 @@ footer .c{grid-column:1/-1;border-top:1px solid #2f5644;padding-top:22px;font-si
 <footer><div class="in"><a class="logo" href="#"><img src="img/icone.svg" alt="">ApuFlyReel</a><nav><a class="l" id="pv" href="privacidade.html" data-t="pv"></a><a class="l" href="https://github.com/afnovais/apuflyreel-app/issues" data-t="ct"></a></nav>
  <div class="c"><span><span data-t="mp"></span> Sentinel-2 cloudless – s2maps.eu by EOX (Copernicus Sentinel 2016/2017 modif.) · © Mapterhorn</span><span data-t="tm"></span></div></div></footer>
 <script src="textos.js"></script><script>
-{ const $=q=>document.querySelector(q), L=[['pt','Português','pt-BR'],['es','Español','es'],['fr','Français','fr'],['en','English','en'],['de','Deutsch','de'],['it','Italiano','it']], v=$('#v'), snd=$('#snd'), ul=$('.lang ul'), b=$('#lang'); let i=0;
+{ const $=q=>document.querySelector(q), L=[['pt','Português','pt-BR'],['es','Español','es'],['fr','Français','fr'],['en','English','en'],['de','Deutsch','de'],['it','Italiano','it']], v=$('#v'), g=$('#g'), snd=$('#snd'), ul=$('.lang ul'), b=$('#lang'); let i=0;
  const flag=k=>'img/bandeira_'+k+'.svg', T=k=>TEXTOS[k][i];
  const menu=o=>{ul.hidden=!o;b.setAttribute('aria-expanded',o)};
  const sound=()=>{snd.textContent=T(v.muted?'on':'off')};
@@ -123,11 +130,11 @@ footer .c{grid-column:1/-1;border-top:1px solid #2f5644;padding-top:22px;font-si
   for(const e of document.querySelectorAll('[data-t]')) e.textContent=T(e.dataset.t);
   for(const e of document.querySelectorAll('[data-n]')) e.textContent=(+e.dataset.n).toLocaleString(tag==='es'?'de':tag)+(e.dataset.n>999?' m':' km');
   $('#qa').replaceChildren(...PERGUNTAS.map(q=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=q[0][n];p.textContent=q[1][n];d.append(s,p);return d}));
-  $('#pv').href='privacidade.html?lang='+k; $('#gv').src='img/vela-'+k+'.webp'; $('#gs').src='img/selete-'+k+'.webp'; const was=!v.paused; v.src='img/voo-'+k+'.mp4'; if(was) v.play().catch(()=>{});
+  $('#pv').href='privacidade.html?lang='+k; $('#gv').src='img/vela-'+k+'.webp'; $('#gs').src='img/selete-'+k+'.webp'; for(const [e,f] of [[v,'voo-'],[g,'amigos-']]){const was=!e.paused;e.src='img/'+f+k+'.mp4';if(was)e.play().catch(()=>{})}
   for(const x of ul.querySelectorAll('button')) x.setAttribute('aria-current',x.dataset.i==n); sound(); }
  ul.append(...L.map(([k,name],n)=>{const li=document.createElement('li'),x=document.createElement('button'),f=new Image();f.src=flag(k);f.alt='';x.dataset.i=n;x.append(f,name);x.onclick=()=>{set(n);menu(false);b.focus();try{localStorage.lang=k}catch{}};li.append(x);return li}));
  b.onclick=()=>menu(ul.hidden); addEventListener('click',e=>{if(!e.target.closest('.lang'))menu(false)}); addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
  snd.onclick=()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0}v.play();sound()};
- const calm=matchMedia('(prefers-reduced-motion:reduce)').matches; if(calm)v.controls=true; else new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.3}).observe(v);
+ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches; for(const m of [v,g]) if(calm)m.controls=true; else new IntersectionObserver(([e])=>{e.isIntersecting?m.play().catch(()=>{}):m.pause()},{threshold:.3}).observe(m);
  let want; try{want=localStorage.lang}catch{} want=new URLSearchParams(location.search).get('lang')??want??navigator.language.slice(0,2); set(Math.max(0,L.findIndex(l=>l[0]===want)<0?3:L.findIndex(l=>l[0]===want))); }
 </script></body></html>
