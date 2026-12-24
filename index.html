@@ -38,6 +38,11 @@ h1{font-size:clamp(46px,5.7vw,84px);line-height:.96;text-shadow:0 2px 30px rgba(
 .soon{font-weight:500;padding:0 6px;text-shadow:0 1px 12px rgba(9,30,58,.7)}
 .cap{position:absolute!important;bottom:14px;left:0;right:0;font-size:13px;opacity:.92;text-shadow:0 1px 6px #000}
 
+/* vídeo promocional */
+.promo{background:var(--rock);padding:clamp(44px,4.5vw,84px) 0}.promo h2{text-align:center;margin-inline:auto;max-width:16em}
+.wide{margin:clamp(24px,2.6vw,40px) auto 0;max-width:max(560px,calc((100svh - 270px)*16/9))}.wide video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:26px;background:#234;box-shadow:0 30px 70px rgba(40,30,15,.28)}
+.wide .snd{position:static;transform:none;margin:22px auto 0}
+
 /* vídeo */
 .film{background:var(--pine);color:#fff;padding:clamp(64px,8vw,120px) 0}
 .film .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,400px);gap:clamp(40px,8vw,120px);align-items:center}
@@ -90,6 +95,7 @@ footer{background:var(--pine);color:#d5e4dc;padding:56px 0 40px;font-size:15px}
 footer .in{display:grid;grid-template-columns:1fr auto;gap:28px 60px;align-items:start}footer .logo{color:#fff}footer nav{padding:0;gap:26px;flex-wrap:wrap;color:#fff}
 footer .c{grid-column:1/-1;border-top:1px solid #2f5644;padding-top:22px;font-size:14px;word-spacing:.1em;display:grid;gap:4px}footer [data-t=mp]{margin-right:.2em}
 @media(max-width:860px){
+ .wide{max-width:none;margin-inline:calc(max(10vw,40px)/-2 + 10px)}.wide video{border-radius:18px}
  .top{min-height:100svh}.top>picture img{object-position:50% 40%}
  .top:after{background:linear-gradient(180deg,rgba(9,30,58,.5),transparent 34%),linear-gradient(0deg,rgba(6,22,15,.94) 12%,rgba(6,22,15,.62) 34%,transparent 56%)}
  nav .l{display:none}footer nav .l{display:block}
@@ -103,46 +109,48 @@ footer .c{grid-column:1/-1;border-top:1px solid #2f5644;padding-top:22px;font-si
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header class="top"><picture><source media="(max-width:860px)" srcset="img/topo-cel.webp?v=7"><img src="img/topo.webp?v=7" alt="" fetchpriority="high"></picture>
+<header class="top"><picture><source media="(max-width:860px)" srcset="img/topo-cel.webp?v=8"><img src="img/topo.webp?v=8" alt="" fetchpriority="high"></picture>
  <nav class="in"><a class="logo" href="#"><img src="img/icone.svg" alt="">ApuFlyReel</a><a class="l" href="#video" data-t="n1"></a><a class="l" href="#amigos" data-t="n4"></a><a class="l" href="#moldura" data-t="n5"></a><a class="l" href="#equipamento" data-t="n2"></a><a class="l" href="#perguntas" data-t="n3"></a>
   <div class="lang"><button id="lang" aria-haspopup="true" aria-expanded="false"><img alt=""><span></span></button><ul hidden></ul></div></nav>
- <div class="in say"><h1 data-t="h1"></h1><p data-t="sub"></p><div class="go"><a class="btn" href="#video" data-t="see"></a><span class="soon" data-t="soon"></span></div></div>
+ <div class="in say"><h1 data-t="h1"></h1><p data-t="sub"></p><div class="go"><a class="btn" href="#promo" data-t="see"></a><span class="soon" data-t="soon"></span></div></div>
  <p class="in cap"><span data-t="cap"></span></p></header>
 <main>
+<section class="promo" id="promo"><div class="in"><h2 data-t="ph"></h2><div class="wide"><video id="p" poster="img/promo.webp?v=8" muted loop playsinline preload="none"></video><button class="snd" id="psnd" data-t="pon"></button></div></div></section>
 <section class="film" id="video"><div class="in"><div><h2 data-t="vh"></h2><p class="lead" data-t="vp"></p><ol>
  <li><svg viewBox="0 0 44 44"><path d="M12 5h14l8 8v26H12zM26 5v8h8M22 34V21M16.500 26.500 22 21l5.500 5.500"/></svg><div><h3 data-t="s1"></h3><p data-t="s1p"></p></div></li>
  <li><svg viewBox="0 0 44 44"><path d="M4 20C7 9 15 6 22 6s15 3 18 14c-5-4-11-5-18-5S9 16 4 20zM8 18l13 16M36 18 23 34M22 15v18"/><circle cx="22" cy="37" r="3"/></svg><div><h3 data-t="s2"></h3><p data-t="s2p"></p></div></li>
  <li><svg viewBox="0 0 44 44"><rect x="12" y="4" width="20" height="36" rx="4"/><path d="m19 16 8 6-8 6z"/></svg><div><h3 data-t="s3"></h3><p data-t="s3p"></p></div></li></ol></div>
- <div><div class="phone"><video id="v" poster="img/voo.webp?v=7" muted loop playsinline preload="metadata"></video><button class="snd" id="snd" data-t="on"></button></div>
+ <div><div class="phone"><video id="v" poster="img/voo.webp?v=8" muted loop playsinline preload="metadata"></video><button class="snd" id="snd" data-t="on"></button></div>
  <div class="nums"><div><b data-n="53.2">53,2 km</b><span data-t="k1"></span></div><div><b>1h22</b><span data-t="k2"></span></div><div><b data-n="3993">3.993 m</b><span data-t="k3"></span></div></div></div></div></section>
-<section class="crew" id="amigos"><div class="in"><div class="phone"><video id="g" poster="img/amigos.webp?v=7" muted loop playsinline preload="none"></video></div>
+<section class="crew" id="amigos"><div class="in"><div class="phone"><video id="g" poster="img/amigos.webp?v=8" muted loop playsinline preload="none"></video></div>
  <div class="txt"><h2 data-t="fh"></h2><p class="lead" data-t="fp"></p><dl><div style="--c:#d93d1f"><dt data-t="f1"></dt><dd data-t="f1p"></dd></div><div style="--c:#1f4194"><dt data-t="f2"></dt><dd data-t="f2p"></dd></div><div style="--c:#fbe111"><dt data-t="f3"></dt><dd data-t="f3p"></dd></div></dl><small data-t="fs"></small></div></div></section>
 <section class="edge" id="moldura"><div class="in"><div><h2 data-t="mh"></h2><p class="lead" data-t="mt"></p><dl><div><dt data-t="m1"></dt><dd data-t="m1p"></dd></div><div><dt data-t="m2"></dt><dd data-t="m2p"></dd></div><div><dt data-t="m3"></dt><dd data-t="m3p"></dd></div></dl><small data-t="ms"></small></div>
- <video id="m" poster="img/moldura.webp?v=7" muted loop playsinline preload="none"></video></div></section>
+ <video id="m" poster="img/moldura.webp?v=8" muted loop playsinline preload="none"></video></div></section>
 <section class="acts"><div class="in"><div class="head"><h2 data-t="ah"></h2><p data-t="ap"></p></div><div class="strip">
- <figure><img src="img/infla.webp" alt="" loading="lazy"><figcaption data-t="a1"></figcaption></figure><figure><img src="img/corre.webp" alt="" loading="lazy"><figcaption data-t="a2"></figcaption></figure><figure><img src="img/voo.webp?v=7" alt="" loading="lazy"><figcaption data-t="a3"></figcaption></figure><figure><img src="img/pouso.webp" alt="" loading="lazy"><figcaption data-t="a4"></figcaption></figure></div></div></section>
-<section class="land"><img src="img/torres.webp?v=7" alt="" loading="lazy"><div class="in"><div class="box"><h2 data-t="lh"></h2><p data-t="lp"></p></div></div></section>
+ <figure><img src="img/infla.webp" alt="" loading="lazy"><figcaption data-t="a1"></figcaption></figure><figure><img src="img/corre.webp" alt="" loading="lazy"><figcaption data-t="a2"></figcaption></figure><figure><img src="img/voo.webp?v=8" alt="" loading="lazy"><figcaption data-t="a3"></figcaption></figure><figure><img src="img/pouso.webp" alt="" loading="lazy"><figcaption data-t="a4"></figcaption></figure></div></div></section>
+<section class="land"><img src="img/torres.webp?v=8" alt="" loading="lazy"><div class="in"><div class="box"><h2 data-t="lh"></h2><p data-t="lp"></p></div></div></section>
 <section class="gear" id="equipamento"><div class="in"><div class="txt"><h2 data-t="gh"></h2><p data-t="gp"></p><dl><div><dt data-t="g1"></dt><dd data-t="g1p"></dd></div><div><dt data-t="g2"></dt><dd data-t="g2p"></dd></div><div><dt data-t="g3"></dt><dd data-t="g3p"></dd></div></dl><small data-t="gs"></small></div>
  <div class="duo"><div class="phone"><img id="gv" alt="Sol Atmus 3" loading="lazy"></div><div class="phone"><img id="gs" alt="Sol X-Light 2" loading="lazy"></div></div></div></section>
 <section class="ask" id="perguntas"><div class="in"><h2 data-t="qh"></h2><div id="qa"></div></div></section>
 </main>
 <footer><div class="in"><a class="logo" href="#"><img src="img/icone.svg" alt="">ApuFlyReel</a><nav><a class="l" id="pv" href="privacidade.html" data-t="pv"></a><a class="l" id="ct" data-t="ct"></a></nav>
  <div class="c"><span><span data-t="mp"></span> Sentinel-2 cloudless – s2maps.eu by EOX (Copernicus Sentinel 2016/2017 modif.) · © Mapterhorn</span><span data-t="tm"></span></div></div></footer>
-<script src="textos.js?v=7"></script><script>
+<script src="textos.js?v=8"></script><script>
 document.getElementById('ct').href='mailto:'+['afnovais','gmail.com'].join('@')+'?subject=ApuFlyReel'; // montado aqui para o endereço não ficar inteiro no HTML (robôs de spam)
-{ const $=q=>document.querySelector(q), L=[['pt','Português','pt-BR'],['es','Español','es'],['fr','Français','fr'],['en','English','en'],['de','Deutsch','de'],['it','Italiano','it']], v=$('#v'), g=$('#g'), fr=$('#m'), snd=$('#snd'), ul=$('.lang ul'), b=$('#lang'); let i=0;
- const flag=k=>'img/bandeira_'+k+'.svg', T=k=>TEXTOS[k]?.[i]??'', V='?v=7'; // mudou texto, imagem ou vídeo: aumentar o número aqui e em textos.js?v=
+{ const $=q=>document.querySelector(q), L=[['pt','Português','pt-BR'],['es','Español','es'],['fr','Français','fr'],['en','English','en'],['de','Deutsch','de'],['it','Italiano','it']], v=$('#v'), g=$('#g'), fr=$('#m'), p=$('#p'), snd=$('#snd'), psnd=$('#psnd'), ul=$('.lang ul'), b=$('#lang'); let i=0;
+ const flag=k=>'img/bandeira_'+k+'.svg', T=k=>TEXTOS[k]?.[i]??'', V='?v=8'; // mudou texto, imagem ou vídeo: aumentar o número aqui e em textos.js?v=
  const menu=o=>{ul.hidden=!o;b.setAttribute('aria-expanded',o)};
- const sound=()=>{snd.textContent=T(v.muted?'on':'off')};
+ const sound=()=>{snd.textContent=T(v.muted?'on':'off');psnd.textContent=T(p.muted?'pon':'off');p.loop=p.muted};
  function set(n){ i=n; const [k,name,tag]=L[n]; document.documentElement.lang=tag; b.querySelector('img').src=flag(k); b.querySelector('span').textContent=k.toUpperCase(); b.setAttribute('aria-label',name);
   for(const e of document.querySelectorAll('[data-t]')) e.textContent=T(e.dataset.t);
   for(const e of document.querySelectorAll('[data-n]')) e.textContent=(+e.dataset.n).toLocaleString(tag==='es'?'de':tag)+(e.dataset.n>999?' m':' km');
   $('#qa').replaceChildren(...PERGUNTAS.map(q=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=q[0][n];p.textContent=q[1][n];d.append(s,p);return d}));
-  $('#pv').href='privacidade.html?lang='+k; $('#gv').src='img/vela-'+k+'.webp'+V; $('#gs').src='img/selete-'+k+'.webp'+V; for(const [e,f] of [[v,'voo-'],[g,'amigos-'],[fr,'moldura-']]){const was=!e.paused;e.src='img/'+f+k+'.mp4'+V;if(was)e.play().catch(()=>{})}
+  $('#pv').href='privacidade.html?lang='+k; $('#gv').src='img/vela-'+k+'.webp'+V; $('#gs').src='img/selete-'+k+'.webp'+V; for(const [e,f] of [[p,'promo-'],[v,'voo-'],[g,'amigos-'],[fr,'moldura-']]){const was=!e.paused;e.src='img/'+f+k+'.mp4'+V;if(was)e.play().catch(()=>{})}
   for(const x of ul.querySelectorAll('button')) x.setAttribute('aria-current',x.dataset.i==n); sound(); }
  ul.append(...L.map(([k,name],n)=>{const li=document.createElement('li'),x=document.createElement('button'),f=new Image();f.src=flag(k);f.alt='';x.dataset.i=n;x.append(f,name);x.onclick=()=>{set(n);menu(false);b.focus();try{localStorage.lang=k}catch{}};li.append(x);return li}));
  b.onclick=()=>menu(ul.hidden); addEventListener('click',e=>{if(!e.target.closest('.lang'))menu(false)}); addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
- snd.onclick=()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0}v.play();sound()};
- const calm=matchMedia('(prefers-reduced-motion:reduce)').matches; for(const m of [v,g,fr]) if(calm)m.controls=true; else new IntersectionObserver(([e])=>{e.isIntersecting?m.play().catch(()=>{}):m.pause()},{threshold:.3}).observe(m);
+ const talk=(x,o)=>{x.muted=!x.muted;o.muted=true;if(!x.muted)x.currentTime=0;x.play();sound()}; snd.onclick=()=>talk(v,p); psnd.onclick=()=>talk(p,v); // um som de cada vez
+ p.onended=()=>{p.muted=true;sound();p.play()}; // a narração toca uma vez; depois volta a repetir sem som
+ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches; for(const m of [p,v,g,fr]) if(calm)m.controls=true; else new IntersectionObserver(([e])=>{e.isIntersecting?m.play().catch(()=>{}):m.pause()},{threshold:.3}).observe(m);
  let want; try{want=localStorage.lang}catch{} want=new URLSearchParams(location.search).get('lang')??want??navigator.language.slice(0,2); set(Math.max(0,L.findIndex(l=>l[0]===want)<0?3:L.findIndex(l=>l[0]===want))); }
 </script></body></html>
