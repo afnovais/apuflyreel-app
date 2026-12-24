@@ -26,6 +26,7 @@ Página de apresentação do app, em https://afnovais.github.io/apuflyreel-app/.
 - Só aparece equipamento de fabricante que autorizou. Hoje: **Sol Paragliders**. Marca nova entra depois da autorização, e a chave `gs` diz quais são.
 - O crédito dos mapas no rodapé é exigência de licença.
 - Os voos mostrados são inventados e identificados como demonstração.
+- O vídeo é um trecho em **10×** (uma térmica e uma descendente), não o voo inteiro: com o voo todo em 30 s o vário soa mal.
 
 ## Ver no computador
 
