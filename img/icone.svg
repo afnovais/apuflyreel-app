@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="456" viewBox="0 0 456 456">
+  <defs><linearGradient id="wing" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="376" y2="0"><stop offset="0" stop-color="#FFB347"/><stop offset="0.5" stop-color="#FF7A12"/><stop offset="1" stop-color="#EF4444"/></linearGradient></defs>
+  <g transform="translate(228 228) scale(0.84) translate(-228 -250)">
+    <g fill="url(#wing)" stroke="url(#wing)" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M83.4 201.4 A175 175 0 0 1 107.0 173.5 L146.4 214.7 A118 118 0 0 0 130.5 233.5 Z" />
+      <path d="M117.6 164.2 A175 175 0 0 1 148.1 144.3 L174.1 195.0 A118 118 0 0 0 153.5 208.5 Z" />
+      <path d="M160.9 138.4 A175 175 0 0 1 195.9 128.0 L206.3 184.0 A118 118 0 0 0 182.7 191.0 Z" />
+      <path d="M209.8 126.0 A175 175 0 0 1 246.2 126.0 L240.3 182.6 A118 118 0 0 0 215.7 182.6 Z" />
+      <path d="M260.1 128.0 A175 175 0 0 1 295.1 138.4 L273.3 191.0 A118 118 0 0 0 249.7 184.0 Z" />
+      <path d="M307.9 144.3 A175 175 0 0 1 338.4 164.2 L302.5 208.5 A118 118 0 0 0 281.9 195.0 Z" />
+      <path d="M349.0 173.5 A175 175 0 0 1 372.6 201.4 L325.5 233.5 A118 118 0 0 0 309.6 214.7 Z" />
+    </g>
+    <path d="M70 372 C120 330 150 392 196 356" fill="none" stroke="#FFD23A" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="258" cy="318" r="62" fill="#FFFFFF"/>
+    <path d="M240 288 L240 348 L290 318 Z" fill="#EA580C" stroke="#EA580C" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+</svg>

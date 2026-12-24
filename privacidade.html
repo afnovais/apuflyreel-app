@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Política de privacidade · ApuFlyReel</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="ApuFlyReel privacy policy"><link rel="icon" href="img/icone.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:#10201a;font:400 18px/1.6 Barlow,'Segoe UI',system-ui,sans-serif}
+h1,h2,.logo{font-family:'Barlow Semi Condensed',Bahnschrift,sans-serif;font-weight:700;line-height:1.08;margin:0}h1{font-size:clamp(38px,6vw,64px);text-wrap:balance}h2{font-size:27px;margin-top:44px}p{margin:10px 0 0;text-wrap:pretty}
+header{background:#0f2a1f;color:#fff;padding-bottom:56px}.in{width:min(780px,100% - 40px);margin-inline:auto}.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0 48px}
+.logo{display:flex;align-items:center;gap:8px;font-size:24px;color:#fff;text-decoration:none}.logo img{width:46px;height:46px}select{font:600 16px Barlow,sans-serif;height:44px;padding:0 14px;border-radius:22px;border:0;background:#1f4735;color:#fff}
+header p{font-size:20px;color:#d5e4dc;margin-top:20px}header small{display:block;margin-top:18px;color:#b4cabf}main{padding:12px 0 72px}.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;margin:28px 20px 0 0;border-radius:26px;background:#ef4a2b;color:#fff;font-weight:600;text-decoration:none}.back{display:inline-block;margin-top:28px;color:inherit}
+:focus-visible{outline:3px solid #ef4a2b;outline-offset:3px}
+</style></head><body>
+<header><div class="in"><div class="bar"><a class="logo" id="home" href="./"><img src="img/icone.svg" alt="">ApuFlyReel</a><select id="lang" aria-label="Idioma / Language"></select></div><h1 id="h"></h1><p id="r"></p><small id="d"></small></div></header>
+<main class="in"><div id="s"></div><a class="btn" id="f" href="https://github.com/afnovais/apuflyreel-app/issues"></a><a class="back" id="b" href="./"></a></main>
+<script src="privacidade.js"></script><script>
+{ const $=q=>document.getElementById(q),L=[['pt','Português','pt-BR'],['es','Español','es'],['fr','Français','fr'],['en','English','en'],['de','Deutsch','de'],['it','Italiano','it']],sel=$('lang'); sel.append(...L.map(([k,n])=>new Option(n,k)));
+ const set=k=>{let i=L.findIndex(l=>l[0]===k);if(i<0)i=3;sel.value=L[i][0];document.documentElement.lang=L[i][2];document.title=TITULO[i]+' · ApuFlyReel';$('h').textContent=TITULO[i];$('r').textContent=RESUMO[i];$('d').textContent=ATUAL[i]+' '+new Date(DATA+'T12:00').toLocaleDateString(L[i][2],{dateStyle:'long'});
+  $('s').replaceChildren(...SECOES.flatMap(([t,x])=>{const a=document.createElement('h2'),b=document.createElement('p');a.textContent=t[i];b.textContent=x[i];return[a,b]}));$('f').textContent=FALAR[i];$('b').textContent=VOLTA[i];$('b').href=$('home').href='./?lang='+L[i][0]};
+ sel.onchange=()=>{set(sel.value);try{localStorage.lang=sel.value}catch{}};
+ let w;try{w=localStorage.lang}catch{} set(new URLSearchParams(location.search).get('lang')??w??navigator.language.slice(0,2)); }
+</script></body></html>
