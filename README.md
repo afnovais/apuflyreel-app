@@ -9,7 +9,7 @@ Página de apresentação do app, em https://afnovais.github.io/apuflyreel-app/.
 - `textos.js`: todos os textos da página e as perguntas (`PERGUNTAS`), sempre na ordem **pt, es, fr, en, de, it**. É o arquivo para editar no dia a dia.
 - `index.html`: estrutura, visual e o script de língua, vídeo e som. Cada `data-t="chave"` puxa um texto de `textos.js`.
 - `privacidade.html` e `privacidade.js`: política de privacidade nas seis línguas, com a data em `DATA`. As lojas apontam para `privacidade.html`.
-- `img/`: imagens, bandeiras e, por língua, `voo-<língua>.mp4`, `amigos-<língua>.mp4` (voo em grupo), `moldura-<língua>.mp4` (4:5, com a moldura da Sol), `vela-<língua>.webp` e `selete-<língua>.webp`. `link.jpg` (1200×630) é a figura que aparece ao mandar o link.
+- `img/`: imagens, bandeiras e, por língua, `promo-<língua>.mp4` (vídeo da Play Store com narração, em 720p; começa mudo), `voo-<língua>.mp4`, `amigos-<língua>.mp4` (voo em grupo), `moldura-<língua>.mp4` (4:5, com a moldura da Sol), `vela-<língua>.webp` e `selete-<língua>.webp`. `link.jpg` (1200×630) é a figura que aparece ao mandar o link.
 
 `?lang=de` abre direto numa língua. Sem isso, vale a última escolhida ou a do aparelho; língua desconhecida abre em inglês.
 
