@@ -13,6 +13,10 @@ Página de apresentação do app, em https://afnovais.github.io/apuflyreel-app/.
 
 `?lang=de` abre direto numa língua. Sem isso, vale a última escolhida ou a do aparelho; língua desconhecida abre em inglês.
 
+## Antes de publicar: aumentar o `?v=`
+
+O navegador guarda os arquivos por 10 minutos ou mais. Quem já visitou podia receber a página nova com o `textos.js` antigo e ver a página sem textos. Mudou `textos.js`, `privacidade.js`, imagem ou vídeo: trocar **todos** os `?v=N` de `index.html` e `privacidade.html` pelo número seguinte.
+
 ## Mudanças comuns
 
 - **Texto:** mudar as seis línguas da mesma chave. **Pergunta nova:** mais um item em `PERGUNTAS`.
