@@ -1,0 +1,23 @@
+// Monta a página de ajuda do tema em <body data-tema>, na língua escolhida (?lang=, a última usada ou a do aparelho).
+{ const L=[['pt','Português','pt-BR'],['es','Español','es'],['fr','Français','fr'],['en','English','en'],['de','Deutsch','de'],['it','Italiano','it']], V='?v=1', id=document.body.dataset.tema, tema=TEMAS.find(t=>t.id===id), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const F={como:['Como usar o ApuFlyReel','Cómo usar ApuFlyReel','Comment utiliser ApuFlyReel','How to use ApuFlyReel','So benutzt du ApuFlyReel','Come usare ApuFlyReel'],
+  sub:['Escolha o que você quer fazer. Os vídeos são curtos e sem som.','Elige lo que quieres hacer. Los vídeos son cortos y sin sonido.','Choisissez ce que vous voulez faire. Les vidéos sont courtes et sans son.','Choose what you want to do. The videos are short and silent.','Wähle, was du tun möchtest. Die Videos sind kurz und ohne Ton.','Scegli cosa vuoi fare. I video sono brevi e senza audio.'],
+  todos:['Todos os assuntos','Todos los temas','Tous les sujets','All topics','Alle Themen','Tutti gli argomenti'], outros:['Outros assuntos','Otros temas','Autres sujets','Other topics','Weitere Themen','Altri argomenti'],
+  site:['Conheça o app','Conoce la app','Découvrir l’appli','About the app','Über die App','Scopri l’app'], pv:['Política de privacidade','Política de privacidad','Politique de confidentialité','Privacy policy','Datenschutzerklärung','Informativa sulla privacy'], fale:['Ainda com dúvida? Escreva para nós','¿Aún tienes dudas? Escríbenos','Encore une question ? Écrivez-nous','Still have a question? Write to us','Noch Fragen? Schreib uns','Hai ancora dubbi? Scrivici'],
+  demo:['Os voos dos vídeos são de demonstração.','Los vuelos de los vídeos son de demostración.','Les vols des vidéos sont des démonstrations.','The flights in the videos are demos.','Die Flüge in den Videos sind Demoflüge.','I voli nei video sono dimostrativi.'],mapas:['Mapas:','Mapas:','Cartes :','Maps:','Karten:','Mappe:']};
+ const el=(n,c,...k)=>{const e=document.createElement(n);if(c)e.className=c;e.append(...k);return e}, link=(h,c,...k)=>{const a=el('a',c,...k);a.href=h;return a};
+ const rico=s=>s.split(/(\[[^\]]+\])/).filter(Boolean).map(p=>p[0]==='['?el('kbd','',p.slice(1,-1)):p); // [x] = botão do app
+ const olho=new IntersectionObserver(l=>{for(const e of l)e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()},{threshold:.35});
+ const set=(k,y)=>{ let i=L.findIndex(l=>l[0]===k); if(i<0)i=3; const l=L[i][0], q='?lang='+l, T=a=>a[i], cards=(a,full)=>el('div','cards',...a.map(t=>link(t.id+'.html'+q,'card',el('b','',T(t.t)),...(full?[el('span','',T(t.d))]:[]))));
+  document.documentElement.lang=L[i][2]; document.title=(tema?T(tema.t):T(F.como))+' · ApuFlyReel'; olho.disconnect();
+  const sel=el('select','',...L.map(([v,n])=>new Option(n,v))); sel.value=l; sel.setAttribute('aria-label','Idioma / Language'); sel.onchange=()=>{try{localStorage.lang=sel.value}catch{} set(sel.value,scrollY);document.querySelector('select').focus({preventScroll:true})};
+  const ico=new Image(); ico.src='../img/icone.svg'; ico.alt='';
+  const head=el('header','',el('div','in',el('div','bar',link('../'+q,'logo',ico,'ApuFlyReel'),sel),...(tema?[link('./'+q,'up','← '+T(F.todos))]:[]),el('h1','',tema?T(tema.t):T(F.como)),el('p','d',tema?T(tema.d):T(F.sub))));
+  const main=el('main',''); if(!tema) main.append(el('div','in',cards(TEMAS,true)));
+  else { main.append(el('div','in',...tema.s.map(s=>{ const txt=el('div','',el('h2','',T(s.h)),el('ol','',...s.p.map(p=>el('li','',el('span','',...rico(T(p)))))),...(s.n?[el('p','n',...rico(T(s.n)))]:[])); if(!s.v&&!s.f)return el('section','',txt);
+    let m; if(s.v){ m=el('video',''); Object.assign(m,{src:`video/${s.v}-${l}.mp4${V}`,poster:`video/${s.v}-${l}.jpg${V}`,muted:true,loop:true,playsInline:true,preload:'none',controls:true}); if(!calm)olho.observe(m); } else { m=new Image(); m.src=`tela/${s.f}-${l}.webp${V}`; m.loading='lazy'; } m.setAttribute(s.v?'aria-label':'alt',T(s.h)); return el('section','v',txt,el('div','phone',m)); })));
+   main.append(el('div','more',el('div','in',el('h2','',T(F.outros)),cards(TEMAS.filter(t=>t!==tema)))));}
+  const mail=['apuflyreel','gmail.com'].join('@');
+  const foot=el('footer','',el('div','in',link('../'+q,'',T(F.site)),link('../privacidade.html'+q,'',T(F.pv)),link('mailto:'+mail+'?subject=ApuFlyReel','',T(F.fale)),el('p','',T(F.demo)+' '+T(F.mapas)+' Sentinel-2 cloudless – s2maps.eu by EOX (Copernicus Sentinel 2016/2017 modif.) · © Mapterhorn')));
+  document.body.replaceChildren(head,main,foot); if(y!=null)scrollTo(0,y); };
+ let w; try{w=localStorage.lang}catch{} set(new URLSearchParams(location.search).get('lang')??w??navigator.language.slice(0,2)); }
