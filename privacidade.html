@@ -12,7 +12,7 @@ header p{font-size:20px;color:#d5e4dc;margin-top:20px}header small{display:block
 </style></head><body>
 <header><div class="in"><div class="bar"><a class="logo" id="home" href="./"><img src="img/icone.svg" alt="">ApuFlyReel</a><select id="lang" aria-label="Idioma / Language"></select></div><h1 id="h"></h1><p id="r"></p><small id="d"></small></div></header>
 <main class="in"><div id="s"></div><a class="btn" id="f"></a><a class="back" id="b" href="./"></a></main>
-<script src="privacidade.js?v=12"></script><script>
+<script src="privacidade.js?v=13"></script><script>
 { const $=q=>document.getElementById(q),L=[['pt','Português','pt-BR'],['es','Español','es'],['fr','Français','fr'],['en','English','en'],['de','Deutsch','de'],['it','Italiano','it']],sel=$('lang'); sel.append(...L.map(([k,n])=>new Option(n,k)));
  const set=k=>{let i=L.findIndex(l=>l[0]===k);if(i<0)i=3;sel.value=L[i][0];document.documentElement.lang=L[i][2];document.title=TITULO[i]+' · ApuFlyReel';$('h').textContent=TITULO[i];$('r').textContent=RESUMO[i];$('d').textContent=ATUAL[i]+' '+new Date(DATA+'T12:00').toLocaleDateString(L[i][2],{dateStyle:'long'});
   $('s').replaceChildren(...SECOES.flatMap(([t,x])=>{const a=document.createElement('h2'),b=document.createElement('p');a.textContent=t[i];b.textContent=x[i];return[a,b]}));const m=['apuflyreel','gmail.com'].join('@');$('f').textContent=FALAR[i]+' '+m;$('f').href='mailto:'+m+'?subject=ApuFlyReel';$('b').textContent=VOLTA[i];$('b').href=$('home').href='./?lang='+L[i][0]};
